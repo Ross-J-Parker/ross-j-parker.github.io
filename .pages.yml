@@ -1,6 +1,7 @@
 media:
   input: public/images
   output: /images
+
 content:
   - name: posts
     label: Posts
@@ -19,5 +20,13 @@ content:
       - name: tags
         type: string
         list: true
+      - name: body
+        type: rich-text
+
+  - name: about
+    label: About page
+    type: file
+    path: src/data/about.md
+    fields:
       - name: body
         type: rich-text
