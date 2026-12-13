@@ -1,0 +1,23 @@
+media:
+  input: public/images
+  output: /images
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: excerpt
+        type: text
+      - name: image
+        type: image
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        type: rich-text
